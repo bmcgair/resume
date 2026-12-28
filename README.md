@@ -16,7 +16,7 @@ Senior DevOps and Infrastructure Engineer High-impact engineer with 25 years of 
 
 - **Cloud Architecture:** Multi-cloud design (AWS, Azure, GCP); high availability, fault tolerance, disaster recovery, and cost optimization.
 - **Infrastructure as Code:** Terraform, CloudFormation, Chef, Ansible.
-- **Containerization & Orchestration:** Kubernetes, Helm, Docker, AWS ECS/Fargate, microservices architecture.
+- **Containerization & Orchestration:** Kubernetes, Helm, Docker, AWS ECS/Fargate.
 - **CI/CD & Developer Experience:** GitHub Actions, Jenkins, CircleCI, GitLab, Azure Pipelines.
 - **Security & Compliance:** HashiCorp Vault, IAM policy design, SOC2/HIPAA readiness.
 - **Observability & Monitoring:** Datadog, Prometheus, Grafana, CloudWatch, Rollbar, Sentry.
